@@ -1,4 +1,4 @@
-# Privacy Policy for CS Quiz Master
+# Privacy Policy for bytelearn
 
 **Last updated:** [Date]
 
